@@ -1,35 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
 
-</head>
-<body id="body">
+    <title>Frontend Mentor | Intro section with dropdown navigation</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <img src="images/logo.svg" alt="snap logo" />
+        </div>
 
-  Features
-  Company
-  Careers
-  About
+        <!-- Burger Menu Button (only visible on mobile) -->
+        <button class="burger-menu" id="burgerMenu">
+          <img src="images/icon-menu.svg" alt="menu" class="menu-icon" />
+          <img src="images/icon-close-menu.svg" alt="close menu" class="close-icon" />
+        </button>
 
-  Login
-  Register
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#" class="nav-link"
+                >Features
+                <img
+                  src="images/icon-arrow-down.svg"
+                  alt="drop down"
+                  class="dropdown-icon"
+              /></a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="#" class="nav-link">
+                    <img src="images/icon-todo.svg" alt="" />
+                    Todo List
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <img src="images/icon-calendar.svg" alt="" />
+                    Calendar
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <img src="images/icon-reminders.svg" alt="" />
+                    Reminders
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">
+                    <img src="images/icon-planning.svg" alt="" />
+                    Planning
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link"
+                >Company
+                <img
+                  src="images/icon-arrow-down.svg"
+                  alt=""
+                  class="dropdown-icon"
+              /></a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="#" class="nav-link">History</a>
+                </li>
+                <li>
+                  <a href="#" class="nav-link">Our Team</a>
+                </li>
+                <li><a href="#" class="nav-link">Blog</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">Careers</a>
+            </li>
+            <li class="nav-item">
+              <a href="#" class="nav-link">About</a>
+            </li>
+          </ul>
+        </nav>
 
-  Make remote work
+        <div class="auth-buttons desktop-auth">
+          <button>Login</button>
+          <button>Register</button>
+        </div>
+      </div>
 
-  Get your team in sync, no matter your location. Streamline processes, 
-  create team rituals, and watch productivity soar.
+      <!-- Mobile Navigation Menu -->
+      <nav class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-list">
+          <li class="mobile-nav-item">
+            <a href="#" class="mobile-nav-link mobile-dropdown-toggle">
+              Features
+              <img src="images/icon-arrow-down.svg" alt="dropdown" class="mobile-dropdown-icon" />
+            </a>
+            <ul class="mobile-dropdown-menu">
+              <li><a href="#" class="mobile-nav-link">
+                <img src="images/icon-todo.svg" alt="" /> Todo List
+              </a></li>
+              <li><a href="#" class="mobile-nav-link">
+                <img src="images/icon-calendar.svg" alt="" /> Calendar
+              </a></li>
+              <li><a href="#" class="mobile-nav-link">
+                <img src="images/icon-reminders.svg" alt="" /> Reminders
+              </a></li>
+              <li><a href="#" class="mobile-nav-link">
+                <img src="images/icon-planning.svg" alt="" /> Planning
+              </a></li>
+            </ul>
+          </li>
+          <li class="mobile-nav-item">
+            <a href="#" class="mobile-nav-link mobile-dropdown-toggle">
+              Company
+              <img src="images/icon-arrow-down.svg" alt="dropdown" class="mobile-dropdown-icon" />
+            </a>
+            <ul class="mobile-dropdown-menu">
+              <li><a href="#" class="mobile-nav-link">History</a></li>
+              <li><a href="#" class="mobile-nav-link">Our Team</a></li>
+              <li><a href="#" class="mobile-nav-link">Blog</a></li>
+            </ul>
+          </li>
+          <li class="mobile-nav-item">
+            <a href="#" class="mobile-nav-link">Careers</a>
+          </li>
+          <li class="mobile-nav-item">
+            <a href="#" class="mobile-nav-link">About</a>
+          </li>
+        </ul>
 
-  Learn more
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Zakaria Elkhadir</a>.
-  </div>
-  <script src="main.js"></script>
-</body>
+        <div class="mobile-auth-buttons">
+          <button class="mobile-login-btn">Login</button>
+          <button class="mobile-register-btn">Register</button>
+        </div>
+      </nav>
+    </header>
+
+
+    </header>
+
+    <main>
+      <!--    hero section-->
+      <section class="hero-section">
+        <div class="left">
+          <h1>Make <span class="mobile-break">remote work</span></h1>
+          <p>
+            Get you team in sync, no matter your location.
+            <br />Streamline processes, create team rituals, and<br />watch
+            productivity soar.
+          </p>
+          <button>Learn more</button>
+          <div class="icons">
+            <img class="company-col" src="images/client-databiz.svg" alt="" />
+            <img
+              class="company-col"
+              src="images/client-audiophile.svg"
+              alt=""
+            />
+            <img class="company-col" src="images/client-meet.svg" alt="" />
+            <img class="company-col" src="images/client-maker.svg" alt="" />
+          </div>
+        </div>
+        <div class="right">
+          <img class="hero-image" src="images/image-hero-desktop.png" alt="" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">Zakaria Elkhadir</a>.
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
 </html>
